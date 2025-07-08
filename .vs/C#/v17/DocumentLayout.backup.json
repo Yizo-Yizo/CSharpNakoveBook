@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|c:\\users\\panth\\onedrive\\documents\\git\\csharpnakovebook\\c#\\graph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|solutionrelative:c#\\graph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|c:\\users\\panth\\onedrive\\documents\\git\\csharpnakovebook\\c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|solutionrelative:c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|c:\\users\\panth\\onedrive\\documents\\git\\csharpnakovebook\\c#\\binarytree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|solutionrelative:c#\\binarytree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|c:\\users\\panth\\onedrive\\documents\\git\\csharpnakovebook\\c#\\binarytreee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|solutionrelative:c#\\binarytreee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|c:\\users\\panth\\onedrive\\documents\\git\\csharpnakovebook\\c#\\bidictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60884517-3761-478F-AE4F-827F0FEED461}|C#\\C#.csproj|solutionrelative:c#\\bidictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,58 +28,43 @@
         },
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Graph.cs",
-              "DocumentMoniker": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\Graph.cs",
-              "RelativeDocumentMoniker": "C#\\Graph.cs",
-              "ToolTip": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\Graph.cs",
-              "RelativeToolTip": "C#\\Graph.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAowFgAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-18T22:35:31.82Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BinaryTreee.cs",
-              "DocumentMoniker": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\BinaryTreee.cs",
-              "RelativeDocumentMoniker": "C#\\BinaryTreee.cs",
-              "ToolTip": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\BinaryTreee.cs",
-              "RelativeToolTip": "C#\\BinaryTreee.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-15T08:22:49.984Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "BiDictionary.cs",
+              "DocumentMoniker": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\BiDictionary.cs",
+              "RelativeDocumentMoniker": "C#\\BiDictionary.cs",
+              "ToolTip": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\BiDictionary.cs",
+              "RelativeToolTip": "C#\\BiDictionary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T18:57:18.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\Program.cs",
               "RelativeDocumentMoniker": "C#\\Program.cs",
               "ToolTip": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\Program.cs",
               "RelativeToolTip": "C#\\Program.cs",
-              "ViewState": "AgIAACAIAAAAAAAAAAAuwCUIAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO4MAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2023-11-13T20:31:27.596Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BinaryTree.cs",
-              "DocumentMoniker": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\BinaryTree.cs",
-              "RelativeDocumentMoniker": "C#\\BinaryTree.cs",
-              "ToolTip": "C:\\Users\\panth\\OneDrive\\Documents\\Git\\CSharpNakoveBook\\C#\\BinaryTree.cs",
-              "RelativeToolTip": "C#\\BinaryTree.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAAwEIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-13T07:39:17.612Z",
+              "WhenOpened": "2025-01-19T00:32:32.006Z",
               "EditorCaption": ""
             }
           ]

@@ -2097,7 +2097,7 @@ skillful software engineers.</p></body>
         graph.AddEdge(2, 5);
 
         // Perform DFS traversal
-        graph.PerformDFS();*/
+        graph.PerformDFS();
 
         // Ch 17 No. 10
         string directoryPath = @"C:\Windows\"; // Directory to search
@@ -2118,6 +2118,183 @@ skillful software engineers.</p></body>
             Console.WriteLine($"An unexpected error occurred: {ex.Message}");
         }
 
+        // Ch 18 No. 1
+
+        // Example array
+        int[] array = { 3, 4, 4, 2, 3, 3, 4, 3, 2 };
+
+        // Dictionary to store the occurrences of each integer
+        Dictionary<int, int> occurrences = new Dictionary<int, int>();
+
+        // Loop through the array and count occurrences
+        foreach (int number in array)
+        {
+            if (occurrences.ContainsKey(number))
+            {
+                occurrences[number]++;
+            }
+            else
+            {
+                occurrences[number] = 1;
+            }
+        }
+
+        // Ch 18 No. 2
+        int[] array = { 4, 2, 2, 5, 2, 3, 2, 3, 1, 5, 2, 6, 6, 6 };
+
+        int[] removedOddOccurances = RemovingOddOccurances(array);
+
+        foreach (int number in removedOddOccurances)
+        {
+            Console.WriteLine(number + ", ");
+        }
+
+        // Ch 18 No. 10
+        SequenceByFormulas();*/
+
+        // Ch 19 No. 1
+        IDictionary<string, List<string>> hastable = new Dictionary<string, List<string>>();
+
+        // Ch 19 No. 2
+        PriorityQueue<int, int> priorityQueue = new PriorityQueue<int, int>();
+
+        // Ch 21 No. 1
+
+    }
+
+    // Ch 21 No. 1
+
+    // Ch 19 No. 2
+
+    // Ch 18 No. 10
+    public static void SequenceByFormulas()
+    {
+
+        var f1HashSet = new HashSet<double>();
+        var f2HashSet = new HashSet<double>();
+        var f3HashSet = new HashSet<double>();
+
+        for (int i = 0; i < 100000; i++)
+        {
+            f1HashSet.Add(F1(i));
+            f2HashSet.Add(F2(i));
+            f3HashSet.Add(F3(i));
+        }
+
+        HashSet<double> unionOfF1F2 = new HashSet<double>();
+        unionOfF1F2.UnionWith(f1HashSet);
+        unionOfF1F2.UnionWith(f2HashSet);
+
+        Console.WriteLine($"union of F1 and F2 {string.Join(", ", unionOfF1F2)}");
+
+        HashSet<double> intersectionF1F2 = new HashSet<double>(f1HashSet);
+        intersectionF1F2.IntersectWith(f2HashSet);
+
+        Console.WriteLine($"intersection of F1 and F2: {string.Join(", ", intersectionF1F2)}");
+    }
+
+    private static double F3(int n)
+    {
+        if (n < 0)
+        {
+            return 0;
+        }
+        else if (n == 0)
+        {
+            return 2;
+        }
+
+        return 2 * F3(n - 1) - 1;
+    }
+    
+    private static double F2(int n)
+    {
+        if (n < 0)
+        {
+            return 0;
+        }
+        else if (n == 0)
+        {
+            return 2;
+        }
+
+        return 3 * F2(n - 1) + 1;
+    }
+    private static double F1(int n)
+    {
+        if (n < 0)
+        {
+            return 0;
+        }
+        else if (n == 0)
+        {
+            return 1;
+        }
+
+        return 2 * F1(n - 1) + 3;
+    }
+    // Ch 18 No. 3
+    public static void ReadTextFile(string text)
+    {
+        // Split the text into words using delimiters
+        char[] delimiters = { ' ', '.', ',', '-', '?', '!', '\n', '\r' };
+        string[] words = text.Split(delimiters, StringSplitOptions.RemoveEmptyEntries);
+
+        // Use a dictionary to count word occurrences (case-insensitive)
+        Dictionary<string, int> occurrences = new Dictionary<string, int>();
+
+        foreach (string word in words)
+        {
+            string lowerWord = word.ToLower();
+            if (occurrences.ContainsKey(lowerWord))
+            {
+                occurrences[lowerWord]++;
+            }
+            else
+            {
+                occurrences[lowerWord] = 1;
+            }
+        }
+
+        // Sort the dictionary by the number of occurrences in descending order
+        var sortedOccurrences = occurrences.OrderByDescending(pair => pair.Value);
+
+        // Print the results
+        foreach (var pair in sortedOccurrences)
+        {
+            Console.WriteLine($"{pair.Key} -> {pair.Value}");
+        }
+    }
+    // Ch 18 No.2
+    public static int[] RemovingOddOccurances(int[] array)
+    {
+        // Step 1: Count occurrences of each number
+        Dictionary<int, int> occurrences = new Dictionary<int, int>();
+
+        foreach (int number in array)
+        {
+            if (occurrences.ContainsKey(number))
+            {
+                occurrences[number]++;
+            }
+            else
+            {
+                occurrences[number] = 1;
+            }
+        }
+
+        // Step 2: Filter numbers with even occurrences
+        List<int> result = new List<int>();
+
+        foreach (int number in array)
+        {
+            if (occurrences[number] % 2 == 0)
+            {
+                result.Add(number);
+            }
+        }
+
+        return result.ToArray();
     }
 
     // Ch 17 No. 10
