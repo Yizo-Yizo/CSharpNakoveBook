@@ -2150,7 +2150,7 @@ skillful software engineers.</p></body>
         }
 
         // Ch 18 No. 10
-        SequenceByFormulas();*/
+        SequenceByFormulas();
 
         // Ch 19 No. 1
         IDictionary<string, List<string>> hastable = new Dictionary<string, List<string>>();
@@ -2159,10 +2159,176 @@ skillful software engineers.</p></body>
         PriorityQueue<int, int> priorityQueue = new PriorityQueue<int, int>();
 
         // Ch 21 No. 1
+        int value=010, i=5, w;
+        
+        switch (value)
+        {
+            case 10:
+                w = 5;
+                Console.WriteLine(w);
+                break;
+            case 9:
+                i = 0;
+                break;
+            case 8:
+                Console.WriteLine("8 ");
+                break;
+            default:
+                Console.WriteLine("def ");
+                {
+                    Console.WriteLine("hoho ");
+                }
 
+            for (int k = 0; k < i; k++, Console.WriteLine(k - 'f')) ; break;
+        } { Console.WriteLine("loop!"); }
+
+        // Ch 22 No. 1
+
+        StringBuilder sb = new StringBuilder("Hello, World!");
+        StringBuilder substring = sb.Substring(7, 5); // Extract "World"
+        Console.WriteLine(substring.ToString()); // Output: World
+
+        // Ch 22 No. 2
+        IEnumerable<int> numbers = new List<int> { 7, 3, 9, 2, 5 };
+
+        Console.WriteLine("Sum of numbers: " + numbers.Sum());
+
+        Console.WriteLine("Minimum number: " + numbers.Min());
+
+        Console.WriteLine("Maximum number: " + numbers.Max());
+        
+        Console.WriteLine("Average of numbers: " + numbers.Average());
+
+        // Ch 22 No. 3
+
+        StudentLINQ[] students = new StudentLINQ[]
+        {
+            new StudentLINQ("Alice", "Smith", 33),
+            new StudentLINQ("Bob", "Johnson", 25),
+            new StudentLINQ("Charlie", "Brown", 28),
+            new StudentLINQ("David", "Williams", 30),
+            new StudentLINQ("Eve", "Jones", 22)
+        };
+
+        //NameBeforeLastName(students);
+
+        // Ch 22 No. 4
+        PrintStudentsWithAgeBetween18And24(students);
+
+        // Ch 22 No. 5
+        StudentLINQ[] students = new StudentLINQ[]
+        {
+            new StudentLINQ("Alice", "Smith", 33),
+            new StudentLINQ("Bob", "Johnson", 25),
+            new StudentLINQ("Charlie", "Brown", 28),
+            new StudentLINQ("David", "Williams", 30),
+            new StudentLINQ("Eve", "Jones", 22)
+        };
+
+        var sortedStudents = SortStudentsByNameAndLastName(students);
+        foreach (var student in sortedStudents)
+        {
+            Console.WriteLine($"Name: {student.Name}, Last Name: {student.LastName}");
+        }
+
+        // Ch 22 No. 6
+        Random rand = new Random();
+        List<int> numbers = new List<int>();
+
+        for (int i = 0; i < 100; i++)
+        {
+            numbers.Add(rand.Next(1, 1001)); // random int between 1 and 1000
+        }
+
+        var divisibleBy7And3 = DivisibleBy7And3(numbers);
+
+        Console.WriteLine("Numbers divisible by both 7 and 3:");
+        foreach (var number in divisibleBy7And3)
+        {
+            Console.Write(number + ", ");
+        }
+
+        Console.WriteLine("Numbers divisible by both 7 and 3 (LINQ):");
+        var divisibleBy7And3LINQ = DivisibleBy7And3LINQ(numbers);
+        foreach (var number in divisibleBy7And3LINQ)
+        {
+            Console.Write(number + ", ");
+        }*/
+
+        // Ch 22 No. 7
+        string text = "In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a document or a typeface without relying on meaningful content. Lorem ipsum may be used as a placeholder before the final copy is available.";
+
+        Console.WriteLine(text.CapitilazeFirstLetter());
     }
 
-    // Ch 21 No. 1
+    // Ch 22 No. 7
+
+    // Ch 22 No. 6
+    public static IEnumerable<int> DivisibleBy7And3(List<int> numbers)
+    {
+        var divisibleBy7And3 = numbers.Where(n => n % 7 == 0 && n % 3 == 0);
+
+        return divisibleBy7And3;
+    }
+
+    public static IEnumerable<int> DivisibleBy7And3LINQ(List<int> numbers)
+    {
+        var divisibleBy7And3 = from number in numbers
+                               where number % 7 == 0 && number % 3 == 0
+                               select number;
+
+        return divisibleBy7And3;
+    }
+
+    // Ch 22 No. 5
+    public static IOrderedEnumerable<StudentLINQ> SortStudentsByNameAndLastName(StudentLINQ[] students)
+    {
+        var sortedStudents = students
+                             .OrderByDescending(s => s.Name)
+                             .ThenByDescending(s => s.LastName);
+
+        return sortedStudents;
+    }
+
+    public static IEnumerable<StudentLINQ> SortStudentsByNameAndLastNameLINQ(StudentLINQ[] students)
+    {
+        var sortedStudents = from student in students
+                             orderby student.Name descending, student.LastName descending
+                             select student;
+
+        return sortedStudents;
+    }
+    // Ch 22 No. 4
+    public static void PrintStudentsWithAgeBetween18And24(StudentLINQ[] students)
+    {
+        var filteredStudents = from student in students
+                               where student.Age >= 18 && student.Age <= 24
+                               select student;
+
+        foreach (var student in filteredStudents)
+        {
+            Console.WriteLine($"Name: {student.Name}, Last Name: {student.LastName}, Age: {student.Age}");
+        }
+    }
+
+    // Ch 22 No. 3
+    public static void NameBeforeLastName(StudentLINQ[] students)
+    {
+        var namesBeforeLastName = from student in students
+                                  where student.Name[0] < student.LastName[0]
+                                  select student;
+
+        foreach (var student in namesBeforeLastName)
+        {
+            Console.WriteLine($"Name: {student.Name}, Last Name: {student.LastName}");
+        }
+    }
+
+    // Ch 22 No. 1
+    // StringBuilderExtensions.cs
+
+    // Ch 22 No. 2
+    // IEnumerableExtensions.cs
 
     // Ch 19 No. 2
 
